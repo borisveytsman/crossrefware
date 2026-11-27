@@ -35,11 +35,19 @@ one article. It is written by the \path{resphilosophica} package
 procedure (\url{https://tug.org/TUGboat/repository.html}). It can also
 be created by hand.
 
-Several scripts, \path{bibdoiadd}, \path{bibmradd} and \path{bibzbladd}
-take a \path{bib} file, and add to each entry a DOI, MR or ZBL number
-correspondingly, if they can find this entry in the corresponding
-database.  The output of these scripts reformats the BibTeX entries
-where the respective fields were not already present.
+The script \path{addbibinfo} takes a \path{bib} file and adds to each
+entry a DOI, MR and ZBL numbers if it can find this entry in the
+corresponding database.  This script requieres
+\path{LWP::Protocols::https} module which may present some problems
+during installation.  In particular, for MacOS Homebrew package
+manager you need to install \path{openssl@3} and issue the commands
+\begin{verbatim}
+export OPENSSL_PREFIX=$(brew --prefix openssl@3)
+export CPATH="$OPENSSL_PREFIX/include"
+export LIBRARY_PATH="$OPENSSL_PREFIX/lib"
+export PKG_CONFIG_PATH="$OPENSSL_PREFIX/lib/pkgconfig"
+cpan LWP::Protocols::https
+\end{verbatim}
 
 The \path{bbl2bib} script tries to reconstruct a \path{bib} file from the
 corresponding \path{thebibliography} environment.  One can argue that

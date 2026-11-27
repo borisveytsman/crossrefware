@@ -2,11 +2,10 @@
 
 SCRIPTS = \
 	ltx2crossrefxml.pl \
-	bibdoiadd.pl \
-	bibmradd.pl \
-	bibzbladd.pl \
 	biburl2doi.pl \
-	bbl2bib.pl
+	bbl2bib.pl \
+	addbibinfo.pl
+
 
 PACKAGE = crossrefware
 
@@ -48,6 +47,9 @@ crossrefware.tex: ${SCRIPTS}
 	pod2latex -modify -full -prefile head.ltx -out $@ $+
 
 archive: all clean
+	ln -sf addbibinfo.pl bibdoiadd.pl
+	ln -sf addbibinfo.pl bibmradd.pl
+	ln -sf addbibinfo.pl bibzbladd.pl
 	COPYFILE_DISABLE=1 tar -C .. -czvf ../$(PACKAGE).tgz --exclude '*~' \
 	  --exclude '*.tgz' --exclude '*.zip'  --exclude CVS \
 	  --exclude '.git*' $(PACKAGE)
