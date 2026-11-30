@@ -5,11 +5,17 @@
 
 =head1 NAME
 
-addbibinfo - add information from public databases to a bib file
+addbibinfo, bibdoiadd, bibmradd, bibzbladd - add information from public databases to a bib file
 
 =head1 SYNOPSIS
 
 addbibinfo  [-c I<config>] [-d]  [B<-e> 1|0] [B<-f>] [B<-o> I<output>] [-t all|mr|doi|zbl]  I<bib_file>
+
+bibdoiadd  [-c I<config>] [-d]  [B<-e> 1|0] [B<-f>] [B<-o> I<output>] I<bib_file>
+
+bibmradd  [-c I<config>] [-d]  [B<-e> 1|0] [B<-f>] [B<-o> I<output>] I<bib_file>
+
+bibzbladd  [-c I<config>] [-d]  [B<-e> 1|0] [B<-f>] [B<-o> I<output>] I<bib_file>
 
 =head1 OPTIONS
 

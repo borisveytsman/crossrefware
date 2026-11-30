@@ -1,5 +1,5 @@
 			 Crossrefware Bundle
-			  version 2026-11-17
+			  version 2026-11-30
 
 Scripts useful for working with Crossref, MathSciNet and Zentralblatt MATH.
 
@@ -25,6 +25,8 @@ Installation:
 
 This work was commissioned by The Saint Louis University and
 Princeton University (Mathematics Department). Thank you!
+
+2026-11-30:   - Man pages update
 
 2026-11-27:   - Update to crossref schema 5.5.0.
               - Use data.crossref.org in xsi:schemaLocation
